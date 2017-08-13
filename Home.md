@@ -15,6 +15,10 @@ UPDATE: Credit: Jagan Gurumurthy
 The CASE_STATUS field denotes the status of the application after LCA(Labor Condition Application) processing. Certified applications are filed with USCIS for H-1B approval. CASE_STATUS: CERTIFIED does not mean the applicant got his/her H-1B visa approved, it just means that he/she is eligible to file an H-1B. For more details on this update, read this discussion.
 
 **CASE_STATUS**:   Status associated with the last significant event or decision. Valid values include “Certified,” “Certified-Withdrawn,” Denied,” and “Withdrawn”.
+"Certified-Withdrawn": my employer who filed my H1b and approved and stamped. But I got another offer in europe so I am working here.
+"Denied":
+"Withdrawn":
+"Certified":
 
 **EMPLOYER_NAME**: Name of employer submitting labor condition application.
 
