@@ -16,11 +16,11 @@ UPDATE: Credit: Jagan Gurumurthy
 
 The CASE_STATUS field denotes the status of the application after LCA(Labor Condition Application) processing. Certified applications are filed with USCIS for H-1B approval. CASE_STATUS: CERTIFIED does not mean the applicant got his/her H-1B visa approved, it just means that he/she is eligible to file an H-1B. For more details on this update, read this discussion.
 
-**CASE_STATUS**:   Status associated with the last significant event or decision. Valid values include “Certified,” “Certified-Withdrawn,” Denied,” and “Withdrawn”.
-"Certified-Withdrawn": my employer who filed my H1b and approved and stamped. But I got another offer in europe so I am working here. 
-"Denied": H1B was rejected
-"Withdrawn": It means that the employer who filed the H1B petition has decided to withdraw it. With the withdrawal of the LCA the I-129/H petition was automatically withdrawn as well.
-"Certified": Certified means your PERM/Labor is Approved
+**CASE_STATUS**:   Status associated with the last significant event or decision. Valid values include “Certified,” “Certified-Withdrawn,” Denied,” and “Withdrawn”.<br />
+"Certified-Withdrawn": my employer who filed my H1b and approved and stamped. But I got another offer in europe so I am working here. <br />
+"Denied": H1B was rejected. <br />
+"Withdrawn": It means that the employer who filed the H1B petition has decided to withdraw it. With the withdrawal of the LCA the I-129/H petition was automatically withdrawn as well. <br />
+"Certified": Certified means your PERM/Labor is Approved. <br />
 
 
 **EMPLOYER_NAME**: Name of employer submitting labor condition application.
